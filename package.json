@@ -1,0 +1,28 @@
+{
+  "name": "kodeboom-csharp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kodeboom C#: learn C# by breaking it. Friendly errors, levels, a final project. All in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build -c vite.worker.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --no-file-parallelism",
+    "check": "tsc -p tsconfig.json --noEmit && vitest run --no-file-parallelism && bun run build",
+    "verify-engine": "node scripts/verify-engine.mjs",
+    "build-engine": "sh scripts/build-engine.sh"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}
